@@ -7,7 +7,7 @@ import DayCard from '../components/home/DayCard'
 import { useInstallPrompt } from '../hooks/useInstallPrompt'
 import { toLocalDateString } from '../lib/storage'
 
-const DAY_ORDER: DayType[] = ['A', 'B', 'C', 'D']
+const DAY_ORDER: DayType[] = ['1', '2', '3', '4', '5']
 
 export default function HomeScreen() {
   const navigate = useNavigate()
@@ -32,7 +32,7 @@ export default function HomeScreen() {
   }, [state.workouts, today])
 
   // Find which day to suggest today
-  const nextDay = DAY_ORDER.find((d) => !doneDays.has(d)) ?? 'A'
+  const nextDay = DAY_ORDER.find((d) => !doneDays.has(d)) ?? '1'
   const nextDayTemplate = getDayTemplate(nextDay)
 
   const handleStartDay = useCallback(

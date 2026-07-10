@@ -1,4 +1,4 @@
-export type DayType = 'A' | 'B' | 'C' | 'D'
+export type DayType = '1' | '2' | '3' | '4' | '5'
 export type Phase = 1 | 2 | 3
 
 export interface WorkoutSet {

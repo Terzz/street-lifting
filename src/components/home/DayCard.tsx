@@ -1,6 +1,7 @@
 import { DayType } from '../../types'
 import { DAY_COLORS } from '../../constants/theme'
-import { PROGRAM } from '../../constants/program'
+import { getDayTemplate, getExercisesForDay } from '../../lib/programLogic'
+import { useWorkout } from '../../context/WorkoutContext'
 
 interface Props {
   day: DayType
@@ -9,7 +10,9 @@ interface Props {
 }
 
 export default function DayCard({ day, status, onStart }: Props) {
-  const template = PROGRAM.find((d) => d.id === day)!
+  const { state } = useWorkout()
+  const template = getDayTemplate(day)!
+  const exerciseCount = getExercisesForDay(day, state.currentPhase).length
   const color = DAY_COLORS[day]
 
   return (
@@ -36,7 +39,7 @@ export default function DayCard({ day, status, onStart }: Props) {
             </span>
           </div>
           <div className="text-xs text-zinc-500 mt-0.5">
-            {template.exercises.length} exercices · {template.duration}
+            {exerciseCount} exercices · {template.duration}
           </div>
         </div>
         <div className="shrink-0">

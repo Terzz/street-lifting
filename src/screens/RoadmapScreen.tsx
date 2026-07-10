@@ -60,8 +60,8 @@ export default function RoadmapScreen() {
         <div className="bg-surface rounded-lg border border-border p-4">
           <h3 className="text-sm font-semibold text-zinc-100 mb-2">Note</h3>
           <p className="text-xs text-zinc-400 leading-relaxed">
-            En Phase 3, le bloc "Muscle-up negatifs" est debloque dans le Jour C (Tirage Explosif).
-            Les phases precedentes gardent ce mouvement masque pour eviter les blessures.
+            En Phase 2+, les blocs "Muscle-up negatifs" et "Tentatives MU" sont debloques dans le Jour 5 (Pull Volume + Skill MU).
+            La Phase 1 garde ces mouvements masques le temps de construire la force de base.
           </p>
         </div>
       </div>
